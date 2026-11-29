@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday 29.11</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Special+Elite&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- PAGE 1: lock -->
+<div id="lock" class="screen">
+  <div class="ic" ><img src="images/padlock1.png"></div>
+  <h1>ENTER THE CODE</h1>
+  <input id="code" type="password" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off">
+  <button id="go">Unlock</button>
+  <div class="err" id="err"></div>
+</div>
+<div id="loading" class="screen hide">
+  <div>LOADING <div class="fr">🐸</div><div class="fr">🐸</div><div class="fr">🐸</div></div>
+</div>
+
+<!-- PAGE 2: cards -->
+<div id="main" class="screen">
+  <div class="sunlight"></div>
+  <div class="stage" id="stage"></div>
+  <img class="hero" src="images/tapir.png" alt="">
+  <div class="stage" id="stageFront"></div>
+  <img class="balloons" src="images/balloons.webp" alt="">
+  <div class="title">Happy Birthday<small>29.11</small></div>
+  <div class="row" id="row"></div>
+  <div class="cinema"></div>
+</div>
+
+<!-- PAGE 3: detail -->
+<div id="detail" class="screen hide">
+  <div class="others" id="others"></div>
+  <div class="letter" id="letter"></div>
+  <img class="bigfrog" id="bigfrog" alt="">
+</div>
+
+<button id="mute" class="hide" aria-label="Music on/off">🔊</button>
+<script src="js/script.js"></script>
+</body>
+</html>
